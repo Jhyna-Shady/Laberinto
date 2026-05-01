@@ -16,7 +16,7 @@ Se analizan los algoritmos en términos de:
 
 ##  Algoritmos implementados
 
-### 🔹 Búsqueda en Anchura (BFS)
+###  Búsqueda en Anchura (BFS)
 
 * Algoritmo **no informado**
 * Explora por niveles
@@ -25,7 +25,7 @@ Se analizan los algoritmos en términos de:
 
 ---
 
-### 🔹 Búsqueda Greedy
+###  Búsqueda Greedy
 
 * Algoritmo **informado**
 * Usa heurística (distancia Manhattan)
@@ -34,7 +34,7 @@ Se analizan los algoritmos en términos de:
 
 ---
 
-### 🔹 Algoritmo A*
+###  Algoritmo A*
 
 * Combina costo real + heurística
 * Función: `f(n) = g(n) + h(n)`
@@ -79,7 +79,7 @@ python Laberinto.py maze.txt
 
 ---
 
-## 📊 Resultados
+##  Resultados
 
 | Algoritmo | Estados explorados | Optimalidad |
 | --------- | ------------------ | ----------- |
@@ -89,7 +89,7 @@ python Laberinto.py maze.txt
 
 ---
 
-## 🖼️ Visualización
+##  Visualización
 
 El programa genera imágenes que muestran:
 
